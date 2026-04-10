@@ -1,9 +1,9 @@
-# TODO: Project Initialization
+# TODO: GitHub API Fetcher
 
-- [x] Run `npm init -y` to generate `package.json`.
-- [x] Install dependencies: `node-fetch`, `commander`.
-- [x] Configure `package.json` with "type": "module" (for ES modules).
-- [x] Add "bin" entry to `package.json` for `github-activity` CLI.
-- [x] Create `index.js` file with basic setup and shebang.
-- [x] Verify functionality (run `node index.js --help`).
+- [x] Implement function to fetch events from `https://api.github.com/users/<username>/events`.
+- [x] Add basic error handling (e.g., handle 404 for user not found).
+- [x] Parse and display the response JSON in the terminal.
+- [x] Integrate fetching logic with `index.js`.
+- [x] Add `npm start` script to `package.json`.
+- [x] Verify functionality (run `npm start <username>`).
 - [ ] Commit changes following best practices.
