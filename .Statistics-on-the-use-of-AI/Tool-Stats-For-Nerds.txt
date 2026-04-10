@@ -1,0 +1,20 @@
+╭────────────────────────────────────────────────────────────────────╮
+│                                                                    │
+│  Tool Stats For Nerds                                              │
+│                                                                    │
+│  Tool Name                   Calls   Success Rate   Avg Duration   │
+│  ────────────────────────────────────────────────────────────────  │
+│  replace                        24         100.0%          42.5s   │
+│  write_file                     11         100.0%          20.0s   │
+│  run_shell_command              45          88.9%          22.6s   │
+│  read_file                       3         100.0%           67ms   │
+│                                                                    │
+│  User Decision Summary                                             │
+│  Total Reviewed Suggestions:                                  83   │
+│   » Accepted:                                                 78   │
+│   » Rejected:                                                  5   │
+│   » Modified:                                                  0   │
+│  ────────────────────────────────────────────────────────────────  │
+│   Overall Agreement Rate:                                  94.0%   │
+╰────────────────────────────────────────────────────────────────────╯
+
