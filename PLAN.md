@@ -57,9 +57,9 @@ Use GitHub API to fetch user activity and display it in the terminal.
 ## Actionable Planning
 
 ### 1. Decomposition (Tasks)
-- [ ] Initialize project (`package.json`, dependencies).
-- [ ] Implement CLI argument handling using `commander`.
-- [ ] Implement GitHub API fetcher using `node-fetch`.
+- [x] Initialize project (`package.json`, dependencies).
+- [x] Implement CLI argument handling using `commander`.
+- [x] Implement GitHub API fetcher using `node-fetch`.
 - [ ] Implement formatter to display events in the terminal.
 - [ ] Verification: Manual testing with known usernames.
 
