@@ -4,7 +4,7 @@ A simple CLI tool to fetch and display the recent activity of a GitHub user.
 
 ## Features
 - Fetches recent public activity for any GitHub user.
-- Simple, readable output in the terminal.
+- Simple, readable output in the terminal with color-coded event types.
 
 ## Installation
 

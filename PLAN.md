@@ -57,13 +57,15 @@ Use GitHub API to fetch user activity and display it in the terminal.
 ## Actionable Planning
 
 ### 1. Decomposition (Tasks)
+
 - [x] Initialize project (`package.json`, dependencies).
 - [x] Implement CLI argument handling using `commander`.
 - [x] Implement GitHub API fetcher using `node-fetch`.
-- [ ] Implement formatter to display events in the terminal.
-- [ ] Verification: Manual testing with known usernames.
+- [x] Implement formatter to display events in the terminal.
+- [x] Verification: Manual testing with known usernames.
 
 ### 2. Prioritization (MoSCoW)
+
 - **Must have:**
   - Project setup.
   - Argument parsing.
@@ -77,4 +79,5 @@ Use GitHub API to fetch user activity and display it in the terminal.
   - Authentication / OAuth.
 
 ### 3. Verification Strategy
+
 - **Manual Verification:** Running `node index.js <username>` and comparing against browser output.
