@@ -1,4 +1,5 @@
 # Gemini Log
 
-- 2026-04-10: Started implementing GitHub API fetcher logic in `feature/github-api-fetcher` branch.
-- Will implement `fetchGitHubActivity(username)` function to interact with the API.
+- 2026-04-10: Started implementing event formatter logic in `feature/event-formatter`.
+- Will implement `formatActivity(events)` to map GitHub events to readable strings.
+- Will refactor `index.js` to separate fetching and formatting concerns.
