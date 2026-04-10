@@ -1,8 +1,30 @@
 #!/usr/bin/env node
 
 import { Command } from 'commander';
+import fetch from 'node-fetch';
 
 const program = new Command();
+
+async function fetchGitHubActivity(username) {
+  try {
+    const response = await fetch(`https://api.github.com/users/${username}/events`);
+    
+    if (response.status === 404) {
+      console.error(`Error: User '${username}' not found.`);
+      return;
+    }
+    
+    if (!response.ok) {
+      console.error(`Error: Received status ${response.status} from GitHub API.`);
+      return;
+    }
+
+    const data = await response.json();
+    console.log(JSON.stringify(data, null, 2));
+  } catch (error) {
+    console.error('Error fetching activity:', error.message);
+  }
+}
 
 program
   .name('github-activity')
@@ -12,7 +34,7 @@ program
 program
   .argument('<username>', 'GitHub username')
   .action((username) => {
-    console.log(`Fetching activity for: ${username}`);
+    fetchGitHubActivity(username);
   });
 
 program.parse();
