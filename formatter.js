@@ -1,20 +1,25 @@
-import chalk from 'chalk';
+const colors = {
+  yellow: (text) => `\x1b[33m${text}\x1b[0m`,
+  blue: (text) => `\x1b[34m${text}\x1b[0m`,
+  green: (text) => `\x1b[32m${text}\x1b[0m`,
+  white: (text) => `\x1b[37m${text}\x1b[0m`,
+};
 
 export function formatActivity(events) {
   if (!events || events.length === 0) {
-    return chalk.yellow('No recent activity found.');
+    return colors.yellow('No recent activity found.');
   }
 
   return events.map(event => {
     switch (event.type) {
       case 'PushEvent':
-        return chalk.blue(`- Pushed to ${event.repo.name}`);
+        return colors.blue(`- Pushed to ${event.repo.name}`);
       case 'IssuesEvent':
-        return chalk.green(`- ${event.payload.action.charAt(0).toUpperCase() + event.payload.action.slice(1)} an issue in ${event.repo.name}`);
+        return colors.green(`- ${event.payload.action.charAt(0).toUpperCase() + event.payload.action.slice(1)} an issue in ${event.repo.name}`);
       case 'WatchEvent':
-        return chalk.yellow(`- Starred ${event.repo.name}`);
+        return colors.yellow(`- Starred ${event.repo.name}`);
       default:
-        return chalk.white(`- ${event.type} in ${event.repo.name}`);
+        return colors.white(`- ${event.type} in ${event.repo.name}`);
     }
   }).join('\n');
 }

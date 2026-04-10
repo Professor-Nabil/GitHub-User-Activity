@@ -1,11 +1,14 @@
 #!/usr/bin/env node
 
-import { Command } from 'commander';
-import fetch from 'node-fetch';
-
-const program = new Command();
+const args = process.argv.slice(2);
+const username = args[0];
 
 import { formatActivity } from './formatter.js';
+
+if (!username) {
+  console.error('Error: Please provide a GitHub username.');
+  process.exit(1);
+}
 
 async function fetchGitHubActivity(username) {
   try {
@@ -28,15 +31,4 @@ async function fetchGitHubActivity(username) {
   }
 }
 
-program
-  .name('github-activity')
-  .description('Fetch the recent activity of a GitHub user')
-  .version('1.0.0');
-
-program
-  .argument('<username>', 'GitHub username')
-  .action((username) => {
-    fetchGitHubActivity(username);
-  });
-
-program.parse();
+fetchGitHubActivity(username);

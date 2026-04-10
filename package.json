@@ -9,18 +9,21 @@
   },
   "scripts": {
     "start": "node index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test1": "node index.js Professor-Nabil",
+    "test2": "node index.js kamranahmedse",
+    "test:formatter": "node test-formatter.js kamranahmedse"
   },
   "repository": {
     "type": "git",
     "url": "git@github-tester:Professor-Nabil/GitHub-User-Activity.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "chalk": "^5.6.2",
-    "commander": "^13.1.0",
-    "node-fetch": "^3.3.2"
-  }
+  "keywords": [
+    "github",
+    "cli",
+    "activity",
+    "api",
+    "fetch"
+  ],
+  "author": "Professor-Nabil",
+  "license": "ISC"
 }

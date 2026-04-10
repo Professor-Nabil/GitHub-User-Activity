@@ -5,8 +5,8 @@ This project is a CLI tool to fetch and display the recent activity of a GitHub 
 ## Tech Stack
 - Language: Node.js (JavaScript)
 - Package Manager: npm
-- HTTP Client: `node-fetch`
-- CLI Parsing: `commander`
+- CLI Parsing: Built-in `process.argv`
+- HTTP Client: Built-in `fetch`
 
 ## Architecture
 - Single-purpose CLI tool.
@@ -14,8 +14,14 @@ This project is a CLI tool to fetch and display the recent activity of a GitHub 
 - Logic: Fetch events from GitHub API and display formatted output in the terminal.
 
 ## Plan
-- Current focus: Initializing project and implementing core functionality.
+- Current focus: Removing third-party dependencies and migrating to built-in modules.
 - Key Task: Fetching user events via `https://api.github.com/users/<username>/events`.
+
+## Testing
+Always use the following npm scripts to test the application:
+- `npm run test1` (tests with 'Professor-Nabil')
+- `npm run test2` (tests with 'kamranahmedse')
+- `npm run test:formatter` (runs formatting tests)
 
 ## Rules
 - Every time you can edit GEMINI.md, PLAN.md, and TODO.md files as you want.
@@ -24,4 +30,4 @@ This project is a CLI tool to fetch and display the recent activity of a GitHub 
 ## Active State
 - MVP definition approved.
 - Technical strategy defined and approved.
-- Project initialization is the next step.
+- Currently removing third-party dependencies.
