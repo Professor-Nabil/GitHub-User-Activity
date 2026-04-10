@@ -1,0 +1,28 @@
+{
+  "name": "github-user-activity",
+  "version": "1.0.0",
+  "description": "Use GitHub API to fetch user activity and display it in the terminal.",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "github-activity": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github-tester:Professor-Nabil/GitHub-User-Activity.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^13.1.0",
+    "node-fetch": "^3.3.2"
+  }
+}
+    "commander": "^14.0.3",
+    "node-fetch": "^3.3.2"
+  }
+}
